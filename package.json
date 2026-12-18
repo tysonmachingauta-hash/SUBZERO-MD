@@ -1,9 +1,9 @@
 {
-  "name": "subzero-md",
+  "name": "alson-md",
   "version": "7.0.0",
   "type": "module",
-  "description": "SUBZERO-MD V7 — Advanced WhatsApp Bot by Mr Frank OFC 🇿🇼",
-  "author": "Mr Frank OFC (Darrell Mucheri)",
+  "description": "ALSON-MD V7 — Advanced WhatsApp Bot by ALSON OFC 🇿🇼",
+  "author": "ALSON OFC ",
   "license": "MIT",
   "main": "index.js",
 
@@ -16,15 +16,15 @@
 
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mrfrankofcc/subzero-md.git"
+    "url": "git+https://github.com/alsonmachingauta06-lab/Alson.git"
   },
   "bugs": {
-    "url": "https://github.com/mrfrankofcc/subzero-md/issues"
+    "url": "https://github.com/alsonmachingauta06-lab/Alson/issues"
   },
-  "homepage": "https://github.com/mrfrankofcc/subzero-md#readme",
+  "homepage": "https://github.com/alsonmachingauta06-lab/Alson#readme",
   "funding": {
     "type": "individual",
-    "url": "https://github.com/sponsors/mrfr8nk"
+    "url": "https://github.com/sponsors/Alson"
   },
 
   "engines": {
