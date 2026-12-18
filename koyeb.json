@@ -1,5 +1,5 @@
 {
-  "name": "subzero-md",
+  "name": "alson-md",
   "type": "WEB",
   "strategy": {
     "type": "DEPLOYMENT_STRATEGY_TYPE_ROLLING"
@@ -21,7 +21,7 @@
   "env": [
     { "key": "SESSION_ID", "value": "" },
     { "key": "OWNER_NUMBER", "value": "263..." },
-    { "key": "BOT_NAME", "value": "SUBZERO-MD" },
+    { "key": "BOT_NAME", "value": "ALSON-MD" },
     { "key": "COMMAND_MODE", "value": "public" },
     { "key": "TIMEZONE", "value": "Africa/Harare" },
     { "key": "MONGO_URL", "value": "" },
@@ -65,7 +65,7 @@
   "config_files": [],
   "skip_cache": false,
   "git": {
-    "repository": "github.com/mrfr8nk/subzero-md",
+    "repository": "github.com/alsonmachingauta06-lab/Alson",
     "branch": "main",
     "docker": {
       "dockerfile": "/Dockerfile",
